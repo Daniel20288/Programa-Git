@@ -1,0 +1,2 @@
+git remote add github https://github.com/usuario/Programa-Git.git
+git remote -v
